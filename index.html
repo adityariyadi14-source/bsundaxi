@@ -446,6 +446,11 @@ footer::before{content:"";position:absolute;width:420px;height:420px;border-radi
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
 
 /* tambahan bsund */
+.ap{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.apc{display:flex;flex-direction:column;padding:10px 14px;border-radius:14px;font-weight:800;font-size:16px;animation:fl .45s var(--e) both}
+.apc small{font-size:12px;font-weight:700;opacity:.8}
+.apc.j{background:var(--red);color:#fff}.apc.c{background:var(--gbg);color:var(--gold)}.apc.u{background:var(--rbg);color:var(--red2)}
+.apc:nth-child(2){animation-delay:.08s}.apc:nth-child(3){animation-delay:.16s}
 .av.ph{object-fit:cover;object-position:top;background:var(--sf2)}
 .faces{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
 .face{display:flex;flex-direction:column;align-items:center;gap:6px;padding:6px;border-radius:16px;border:2px solid transparent;font-size:12.5px;font-weight:700;line-height:1.25;text-align:center;transition:all .3s var(--e)}
@@ -510,7 +515,7 @@ footer::before{content:"";position:absolute;width:420px;height:420px;border-radi
     <div>
       <span class="tag st">Persiapan ASAS · Kelas XI</span>
       <h1 class="st" style="--i:1">Diajar Basa Sunda <span class="hl">teu bosen</span>.</h1>
-      <p class="lead st" style="--i:2">Carpon, biografi, tokoh sastra Sunda, jeung undak-usuk basa disusun jadi léngkah-léngkah pondok. Unggal bagian aya visual nu bisa dipencét, terus dipungkas ku 45 soal latihan sakelas ASAS.</p>
+      <p class="lead st" style="--i:2">Carpon, biografi, tokoh sastra Sunda, jeung undak-usuk basa disusun jadi léngkah-léngkah pondok. Unggal bagian aya visual nu bisa dipencét, terus dipungkas ku 50 soal latihan sakelas ASAS.</p>
       <div class="cta st" style="--i:3">
         <a href="#carpon" class="btn primary big">Mimitian ti Carpon →</a>
         <a href="#latihan" class="btn big">Langsung latihan soal</a>
@@ -519,25 +524,25 @@ footer::before{content:"";position:absolute;width:420px;height:420px;border-radi
     <div class="art" aria-hidden="true">
       <div class="blob b1"></div><div class="blob b2"></div>
       <div class="fcard fc1"><div class="fl">STRUKTUR CARPON</div><div class="mini-sila" id="miniSila"></div></div>
-      <div class="fcard fc2"><div class="fl">BAGIAN RÉNGSÉ</div><div class="fbig" id="heroDone">0</div><div class="fs">tina 16 bagian</div></div>
+      <div class="fcard fc2"><div class="fl">BAGIAN RÉNGSÉ</div><div class="fbig" id="heroDone">0</div><div class="fs">tina 19 bagian</div></div>
       <div class="fcard fc3"><div class="fl">PEUNTEUN LATIHAN</div><div class="fbig g" id="heroScore">–</div><div class="fs" id="heroScoreS">can dimimitian</div></div>
-      <div class="stk">45<br>soal</div>
+      <div class="stk">50<br>soal</div>
     </div>
   </div></div>
   <div class="marq" aria-hidden="true"><div class="marq-t" id="marq"></div></div>
   <div class="wrap">
     <div class="kpis st" style="--i:4">
       <div class="kpi"><div class="v">3</div><div class="l">Bab</div><div class="s">Carpon · Biografi · Basa</div></div>
-      <div class="kpi"><div class="v">16</div><div class="l">Bagian</div><div class="s">6 + 5 + 5 léngkah</div></div>
-      <div class="kpi"><div class="v">45</div><div class="l">Soal latihan</div><div class="s">A–É, jeung pedaranana</div></div>
+      <div class="kpi"><div class="v">19</div><div class="l">Bagian</div><div class="s">9 + 5 + 5 léngkah</div></div>
+      <div class="kpi"><div class="v">50</div><div class="l">Soal latihan</div><div class="s">A–É, jeung pedaranana</div></div>
       <div class="kpi"><div class="v" id="kpiPct">0%</div><div class="l">Kamajuan</div><div class="s">disimpen di browser ieu</div></div>
     </div>
     <div class="sec">Eusi</div>
     <div class="toc" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">
-      <a href="#carpon" class="card lift"><span class="bn">1</span><h3>Carita Pondok</h3><p>Wangenan, ciri, struktur, unsur intrinsik, jeung analisis cutatan.</p><div class="pb"><i id="pb-carpon" style="width:0"></i></div><span class="go">Buka →</span></a>
+      <a href="#carpon" class="card lift"><span class="bn">1</span><h3>Carita Pondok</h3><p>Wangenan, ciri, struktur, unsur, analisis, fikmin, jeung kalimah aktif-pasif.</p><div class="pb"><i id="pb-carpon" style="width:0"></i></div><span class="go">Buka →</span></a>
       <a href="#biografi" class="card lift"><span class="bn">2</span><h3>Biografi</h3><p>Wangenan, wanda, struktur, padika nyusun, jeung analisis téks.</p><div class="pb"><i id="pb-biografi" style="width:0"></i></div><span class="go">Buka →</span></a>
       <a href="#basa" class="card lift"><span class="bn">3</span><h3>Tokoh &amp; Ragam Basa</h3><p>Opat sastrawan Sunda jeung basa ka sahandapeun, sapantareun, saluhureun.</p><div class="pb"><i id="pb-basa" style="width:0"></i></div><span class="go">Buka →</span></a>
-      <a href="#latihan" class="card lift"><span class="bn">4</span><h3>Latihan 45 Soal</h3><p>Analisis, jebakan, jeung ingetan. Langsung katingali bener-salahna.</p><div class="pb"><i id="pb-latihan" style="width:0"></i></div><span class="go">Mimitian →</span></a>
+      <a href="#latihan" class="card lift"><span class="bn">4</span><h3>Latihan 50 Soal</h3><p>Analisis, jebakan, jeung ingetan. Langsung katingali bener-salahna.</p><div class="pb"><i id="pb-latihan" style="width:0"></i></div><span class="go">Mimitian →</span></a>
     </div>
     <div class="sec">Kudu diapalkeun</div>
     <div class="hafal" id="hafal"></div>
@@ -546,7 +551,7 @@ footer::before{content:"";position:absolute;width:420px;height:420px;border-radi
 </section>
 
 <section class="page" data-p="carpon"><div class="wrap">
-  <div class="phead"><div class="pnum st"><b>Bab 1</b> · 6 bagian</div><h1 class="st" style="--i:1">Carita Pondok (Carpon)</h1><p class="st" style="--i:2">Ti wangenan nepi ka cara nganalisis cutatan carpon dina soal ujian.</p></div>
+  <div class="phead"><div class="pnum st"><b>Bab 1</b> · 9 bagian</div><h1 class="st" style="--i:1">Carita Pondok (Carpon)</h1><p class="st" style="--i:2">Ti wangenan nepi ka cara nganalisis cutatan carpon dina soal ujian.</p></div>
   <div class="st" style="--i:3" id="t-carpon"></div>
 </div></section>
 
@@ -561,15 +566,15 @@ footer::before{content:"";position:absolute;width:420px;height:420px;border-radi
 </div></section>
 
 <section class="page" data-p="latihan"><div class="wrap">
-  <div class="phead"><div class="pnum st"><b>Latihan</b> · 45 soal</div><h1 class="st" style="--i:1">Latihan Soal ASAS</h1><p class="st" style="--i:2">Pilih jawaban, langsung kaluar pedaranana. Jawaban disimpen, jadi bisa dituluykeun engké.</p></div>
+  <div class="phead"><div class="pnum st"><b>Latihan</b> · 50 soal</div><h1 class="st" style="--i:1">Latihan Soal ASAS</h1><p class="st" style="--i:2">Pilih jawaban, langsung kaluar pedaranana. Jawaban disimpen, jadi bisa dituluykeun engké.</p></div>
   <div class="st" style="--i:3;margin-bottom:14px"><div class="seg" id="qFilter"><button data-f="all" class="on">Sadayana</button><button data-f="carpon">Carpon</button><button data-f="biografi">Biografi</button><button data-f="basa">Tokoh &amp; Basa</button><button data-f="no">Nu salah</button></div></div>
   <div class="qz st" style="--i:4">
     <div id="qMain"></div>
     <aside class="qside"><div class="card qs">
       <div class="hint" style="font-weight:700">Peunteun anjeun</div>
-      <div class="score"><span class="v" id="sc">0</span><span class="o">/ 45 bener</span></div>
+      <div class="score"><span class="v" id="sc">0</span><span class="o">/ 50 bener</span></div>
       <div class="sbar"><i id="sbOk" style="background:var(--ok);width:0"></i><i id="sbNo" style="background:var(--bad);width:0"></i></div>
-      <div class="sl"><span><i style="background:var(--ok)"></i><b id="nOk">0</b> bener</span><span><i style="background:var(--bad)"></i><b id="nNo">0</b> salah</span><span><i style="background:var(--ln)"></i><b id="nBl">45</b> can</span></div>
+      <div class="sl"><span><i style="background:var(--ok)"></i><b id="nOk">0</b> bener</span><span><i style="background:var(--bad)"></i><b id="nNo">0</b> salah</span><span><i style="background:var(--ln)"></i><b id="nBl">50</b> can</span></div>
       <div class="grid45" id="grid"></div>
       <button class="btn" style="width:100%;margin-top:14px" data-a="qreset">Malikan ti awal</button>
     </div></aside>
@@ -580,7 +585,7 @@ footer::before{content:"";position:absolute;width:420px;height:420px;border-radi
 <footer>
   <div class="wrap">
     <div class="f-top">
-      <div><div class="f-brand">Diajar Basa Sunda XI.</div><p>Ringkesan bahan ASAS: carpon, biografi, tokoh sastra Sunda, jeung undak-usuk basa, kalawan 45 soal latihan.</p></div>
+      <div><div class="f-brand">Diajar Basa Sunda XI.</div><p>Ringkesan bahan ASAS: carpon, biografi, tokoh sastra Sunda, jeung undak-usuk basa, kalawan 50 soal latihan.</p></div>
       <div><div class="f-h">Kaca</div><div class="f-links"><a href="#beranda">Beranda</a><a href="#carpon">Carpon</a><a href="#biografi">Biografi</a><a href="#basa">Tokoh &amp; ragam basa</a><a href="#latihan">Latihan soal</a></div></div>
       <div><div class="f-h">Séjénna</div><div class="f-act"><button data-a="tcycle"><span id="fTheme">Ganti téma</span></button><button data-a="sfx"><span id="fSfx">Pareuman sora</span></button><button data-a="wipe">Hapus sadaya kamajuan</button></div></div>
     </div>
@@ -598,7 +603,7 @@ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelect
 const KEY='bsund11-v1',TKEY='bsund11-theme';
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){saved={}}
 const S={page:null,step:Object.assign({carpon:0,biografi:0,basa:0},saved.step||{}),done:new Set(saved.done||[]),ans:saved.ans||{},sfx:saved.sfx!==false,qf:'all',qi:0,fin:false,
-  g:{},rv:new Set(),sel:{tl0:0,plot:2,galur:'maju',pus:'kahiji',hl:new Set(),wanda:0,tokoh:0,lev:0,str:false,kamus:false}};
+  g:{},rv:new Set(),ck:new Set(),sel:{tl0:0,plot:2,galur:'maju',pus:0,fb:0,aps:false,hl:new Set(),wanda:0,tokoh:0,lev:0,str:false,kamus:false}};
 function save(){try{localStorage.setItem(KEY,JSON.stringify({step:S.step,done:[...S.done],ans:S.ans,sfx:S.sfx}))}catch(e){}}
 
 const SFX={ctx:null,
@@ -625,7 +630,7 @@ const TOKOH=[
  {id:'dk',n:'D.K. Ardiwinata',full:'Daéng Kanduruan Ardiwinata',l:'Bandung, 1866 – 1947',v:'Poto heubeul (semu coklat) jaman kolonial: maké iket, kacamata buleud, dasi kukupu hideung, jas bodas, jeung medali dina dada.',k:'Nulis <b>Baruang ka nu Ngarora</b> (1914), novél munggaran dina basa Sunda. Kungsi jadi pupuhu Paguyuban Pasundan jeung redaktur Balai Pustaka.'},
  {id:'wahyu',n:'Wahyu Wibisana',full:'Wahyu Wibisana',l:'Cisayong, Tasikmalaya, 1935 – 2014',v:'Sepuh, buuk bodas, maké kopéah hideung jeung jas warna krem. Dina poto keur nyekel piagam Anugerah Ikapi Jabar.',k:'Sastrawan, budayawan, jeung guru. Kawentar ku gending karesmén/drama <b>Mundinglaya di Kusumah</b>, sajak, jeung sisindiran.'},
  {id:'ajip',n:'Ajip Rosidi',full:'Ajip Rosidi',l:'Jatiwangi, Majalengka, 1938 – 2020',v:'Poto hideung-bodas: buuk pondok disisir ka gigir, raray sepuh rada kerepot, seuri ipis, maké kaméja batik.',k:'Sastrawan produktif, ngadegkeun <b>Hadiah Sastra Rancagé</b> (1989), mingpin panyusunan <b>Énsiklopédi Sunda</b>.'},
- {id:'aam',n:'Aam Amilia',full:'Aam Amilia',l:'Bandung, 21 Désémber 1946',v:'Pangarang wanoja (ibu-ibu): maké kerudung coklat jeung ciput hideung nu aya hiasan kukupu, lipen beureum, seuri marahmay.',k:'Pangarang <b>wanoja</b> Sunda nu kasohor ku carpon jeung novél romantis-sosial.'}
+ {id:'aam',n:'Aam Amilia',full:'Aam Amilia',l:'Bandung, 21 Désémber 1946',v:'Pangarang wanoja (ibu-ibu): maké kerudung coklat jeung ciput hideung nu aya hiasan kukupu, lipen beureum, seuri marahmay.',k:'Pangarang <b>wanoja</b> Sunda nu kasohor ku carpon jeung novél romantis-sosial. Buku kumpulan carponna: <b>Layung</b> jeung <b>Panggung Wayang</b>.'}
 ];
 const KAMUS=[['indit','mios','angkat','pergi'],['balik','wangsul','mulih','pulang'],['datang','dongkap','sumping','datang'],['dahar','neda','tuang','makan'],['nginum','nginum','ngaleueut','minum'],['saré','mondok','kulem','tidur'],['imah','rorompok','bumi','rumah'],['gering','udur','teu damang','sakit'],['nanya','tumaros','mariksa','bertanya'],['mawa','ngabantun','nyandak','membawa'],['ngaran','wasta','jenengan','nama'],['umur','umur','yuswa','umur']];
 const LEV=[
@@ -645,25 +650,37 @@ function rv(k,items){return `<div class="rv">${items.map((x,i)=>`<button class="
 /* ===== Bab 1 Carpon ===== */
 const PLOT=[['Oriéntasi','Bubuka','Ngawanohkeun palaku, latar tempat, latar waktu, jeung kaayaan awal saméméh aya masalah.'],['Komplikasi','Eusi','Mimiti muncul masalah atawa konflik antarpalaku.'],['Klimaks','Eusi','Puncak masalah, bagian nu pangtegangna.'],['Résolusi','Panutup','Masalah mimiti réngsé, aya jalan kaluarna.'],['Koda','Panutup','Pungkasan carita, eusina ajén atikan atawa piwejang.']];
 const GALUR={maju:[['A','Awal'],['B','Tengah'],['C','Ahir'],'Galur mérélé/maju: kajadian dicaritakeun runtut ti awal nepi ka ahir.'],mundur:[['C','Kiwari'],['A','Mangsa katukang'],['B','Mangsa katukang'],'Galur mundur (flashback): dimimitian ku kaayaan ayeuna, tuluy nyaritakeun deui mangsa ka tukang.'],mobok:[['B','Tengah konflik'],['A','Asal-usul'],['C','Ahir'],'Galur mobok tengah: carita dimimitian ti tengah-tengah konflik, tuluy dijelaskeun asal-usulna, nepi ka réngsé.']};
+const KUMP=[['Carita Biasa','RAF (Rahmatullah Ading Affandi)'],['Papacangan','Rusman Sutiasumarga'],['Néangan','Caraka (Wiranta)'],['Hujan Munggaran','Ayatrohaédi'],['Jajatén Ninggang Papastén','Yus Rusyana'],['Diwadalkeun ka Siluman','Ki Umbara'],['Halimun Peuting','Iskandarwassid'],['Kanyaah Kolot','Karna Yudibrata'],['Jiad Ajengan, Para Calon, Sapeuting di Cipawening, Ceurik Santri','Usép Romli H.M.'],['Ki Merebot','Ahmad Bakri'],['Murang-maring','Godi Suwarna'],['Layung, Panggung Wayang','Aam Amilia'],['Halis Pasir','Us Tiarsa R.'],['Oknum','Hadi AKS']];
+const KOLEKSI=[['Petingan','dikumpulkeun ku Duduh Durahman'],['Sawidak Carita Pondok','Duduh Durahman, Abdulah Mustapa, jeung Karno Kartadibrata'],['Kanagan','Duduh Durahman jeung Tatang Sumarsono']];
+const PUS=[['Kuring · tokoh utama','“<b>Kuring</b> ngusapan poto heubeul nu geus semu konéng. Harita <b>kuring</b> kelas opat SD…”','Jalma kahiji. “Kuring” nyaritakeun pangalamanana sorangan, jadi <b>tokoh utama</b>.'],
+ ['Kuring · tokoh tambahan','“<b>Kuring</b> ngan bisa neuteup Pa Darma nu keur ngagebrag méja. Ajat, babaturan sakantor <b>kuring</b>, tungkul baé.”','Jalma kahiji. “Kuring” aya dina carita tapi ngan nyaksian; tokoh utamana batur (Ajat jeung Pa Darma).'],
+ ['Manéhna · sarwanyaho','“Ceu Iah neuteup Ujang. <b>Inget kana dirina baheula</b>, basa kapaksa eureun sakola…”','Jalma katilu <b>sarwanyaho</b> (serba tahu): nu nyarita di luar carita, tapi apal kana sagala hal, nepi ka pikiran, ingetan, jeung parasaan palaku.'],
+ ['Manéhna · kawatesanan','“Ujang nangtung hareupeun warung. <b>Manéhna</b> tungkul, teu nyarita nanaon.”','Jalma katilu <b>kawatesanan</b>: nu nyarita ngan <b>salaku panitén</b>, ngabéjakeun naon nu katingali wungkul. Bisa ogé maké ngaran jalma.']];
+const AP=[['Mang Kurdi digégél anjing.',1],['Anjing budug ngégél Mang Kurdi.',0],['Néng Rika nuju maca buku di perpustakaan.',0],['Kuring dipangmeulikeun buku ti Gramédia.',1],['Siti keur sasapu di jero kelas.',0],['Bu Guru dipaparin kado ku Jang Ahmad.',1],['Susi jeung Tanti keur ngetik surat.',0],['Pa Usman disuntik ku dokter Hérman.',1],['Bi Titi unggal isuk dagang sorabi.',0],['Buku Fisika anu Ani dipangmawakeun ku Ahmad.',1]];
 const C=[
 {t:'Wangenan & sajarah',s:'Naon ari carpon?',v:()=>`
- <div class="box red" style="margin-bottom:14px"><h5>Carpon (carita pondok)</h5><p>Karangan <b>rékaan (fiksi)</b> dina wangun <b>lancaran (prosa)</b> nu ukuranana pondok, eusina nyaritakeun kahirupan sapopoé nu <b>réalistis</b>.</p></div>
+ <div class="box red" style="margin-bottom:14px"><h5>Carpon (carita pondok)</h5><p>Karya sastra nu diréka dina basa <b>lancaran (prosa)</b> kalawan ukuranana <b>pondok</b>. Sakapeung disebut <b>tadok</b>. Sarua hartina jeung <i>short story</i> (Inggris) atawa <i>cerpen</i> (Indonésia).</p></div>
+ <div class="g2"><div class="box"><h5>Ukuranana</h5><p>±<b>5.000–7.000 karakter</b>; mun diketik dina kertas A4 mah <b>4–7 kaca</b>.</p></div><div class="box"><h5>Dua rupa carpon</h5><p>Carpon nu pondok (<i>short short story</i>) jeung carpon nu panjang (<i>long short story</i>).</p></div></div>
  ${h4('Sajarah singget carpon Sunda')}
- <div class="tl">${[['1929','Majalah Parahiangan','Carpon Sunda mimiti mekar dina majalah Parahiangan.'],['1930','Dogdog Pangréwong','Buku kumpulan carpon Sunda munggaran, karya G.S.'],['Catetan','Leuwih ti heula','Buku kumpulan carpon dina sastra Sunda medal leuwih ti heula batan dina sastra Indonésia.']].map((e,i)=>`<button class="tl-n ${i===S.sel.tl0?'on':''}" data-a="tl0" data-i="${i}"><span class="tl-d">${e[0]}</span><span class="tl-dot"></span><span class="tl-t">${e[1]}</span></button>`).join('')}</div>
- <div class="detail" id="tl0d">${[['1929','','Carpon Sunda mimiti mekar dina majalah <b>Parahiangan</b>.'],['','','Buku kumpulan carpon Sunda munggaran nyaéta <b>Dogdog Pangréwong</b> karya <b>G.S.</b> (1930).'],['','','Buku kumpulan carpon dina sastra Sunda medal <b>leuwih ti heula</b> batan dina sastra Indonésia.']][S.sel.tl0||0][2]}</div>
- ${h4('Ukuranana dibandingkeun jeung nu séjén')}
- <div class="bars">${[['Fikmin (fiksi mini)',12,'pohara pondok, sababaraha kalimah'],['Carpon',36,'réngsé dibaca sakali diuk (±15–30 menit, 3–10 kaca)'],['Novélét',62,'leuwih panjang tibatan carpon'],['Novél',100,'panjang, konflikna loba, galurna bisa ngarancabang']].map(r=>`<div class="br"><div class="t"><span>${r[0]}</span></div><div class="tr"><i style="width:${r[1]}%;background:${r[0]==='Carpon'?'var(--red)':'var(--rln)'}"></i></div><div class="f">${r[2]}</div></div>`).join('')}</div>
- ${tip('Majalah <b>Parahiangan 1929</b>, buku <b>Dogdog Pangréwong (G.S.) 1930</b>. Ati-ati: <b>Baruang ka nu Ngarora</b> mah <b>novél</b> munggaran, lain kumpulan carpon.')}`},
-{t:'Ciri-ciri carpon',s:'Béda jeung dongéng & novél',v:()=>`
- <div class="g2">${[['Wangunna pondok','Réngsé dibaca dina sakali diuk.'],['Eusina réalistis','Kaharti ku akal, mindeng kapanggih dina kahirupan sapopoé.'],['Galurna basajan & museur','Ngan museur kana hiji kajadian utama; palakuna saeutik, latarna kawatesanan.'],['Jelas pangarangna','Aya nu ngarangna, lain anonim.']].map(x=>`<div class="box"><h5>${x[0]}</h5><p>${x[1]}</p></div>`).join('')}</div>
+ <div class="tl">${[['Mimiti','Majalah Parahiangan'],['1930','Dogdog Pangréwong'],['1930–kiwari','Majalah, koran, buku'],['Kiwari','Cybersastra']].map((e,i)=>`<button class="tl-n ${i===S.sel.tl0?'on':''}" data-a="tl0" data-i="${i}"><span class="tl-d">${e[0]}</span><span class="tl-dot"></span><span class="tl-t">${e[1]}</span></button>`).join('')}</div>
+ <div class="detail">${['Carpon mimiti sumebar dina sastra Sunda basa aya carpon nu dimuat dina majalah <b>Parahiangan</b>. (Buku paket nyebut taun <b>1920</b>; sababaraha sumber séjén nyebut 1929. Nu pasti: majalahna <b>Parahiangan</b>.)','Medal buku kumpulan carpon <b>munggaran</b>: <b>Dogdog Pangréwong</b> karya <b>G.S.</b> (1930). Buku kumpulan carpon dina sastra Sunda medal <b>leuwih ti heula</b> batan dina sastra Indonésia.','Ti taun 1930 nepi ka kiwari, carpon loba dimuat dina majalah jeung koran, sarta réa nu geus dibukukeun.','Kiwari carpon ogé dimuat dina <i>webblog</i>, <i>website</i>, jeung média sosial. Karya sastra nu dimuat dina internét disebut <b>cybersastra</b>.'][S.sel.tl0||0]}</div>
+ ${h4('Buku kumpulan carpon jeung pangarangna')}
+ ${p('Pencét judulna pikeun ningali saha pangarangna. Mangpaat keur soal jebakan.')}
+ ${rv('kp',KUMP)}
+ <div class="g3" style="margin-top:10px">${KOLEKSI.map(k=>`<div class="box"><h5>${k[0]}</h5><p>${k[1]}</p></div>`).join('')}</div>
+ ${tip('<b>Dogdog Pangréwong (G.S., 1930)</b> = kumpulan carpon munggaran. <b>Baruang ka nu Ngarora</b> mah <b>novél</b> munggaran. <b>Carita Biasa</b> karya RAF, lain nu munggaran.')}`},
+{t:'Ciri-ciri carpon',s:'6 ciri numutkeun buku',v:()=>`
+ <div class="g2">${[['1. Wangunna pondok','Wangun karanganana pondok.'],['2. Naratif jeung fiktif','Sifat caritana nyaritakeun (naratif) tur rékaan (fiktif).'],['3. Réalistis','Eusina kaharti ku akal, lain pamohalan saperti dongéng.'],['4. Hiji kajadian','Biasana nyaritakeun hiji kajadian, henteu kompléks saperti novél.'],['5. Tokohna kawatesanan','Jumlah tokohna saeutik, henteu réa kawas novél.'],['6. Numuwuhkeun sikep positif','Eusina leubeut ku ajén atikan, moral, jeung karakter pikeun pieunteungeun nu maca.']].map(x=>`<div class="box"><h5>${x[0]}</h5><p>${x[1]}</p></div>`).join('')}</div>
+ ${p('Ku lantaran pondok, jalan caritana mung sajalur (teu pajurawet kawas novél), latarna digambarkeun saeutik, palakuna ogé teu loba teuing.')}
  ${h4('Bandingkeun')}
  <div class="scroll"><table class="tb"><thead><tr><th></th><th>Carpon</th><th>Dongéng</th><th>Novél</th></tr></thead><tbody>
   <tr><td>Pangarang</td><td>Jelas</td><td>Anonim</td><td>Jelas</td></tr>
   <tr><td>Eusi</td><td>Réalistis</td><td>Sok aya pamohalan</td><td>Réalistis</td></tr>
-  <tr><td>Kajadian</td><td>Hiji kajadian utama</td><td>Rupa-rupa</td><td>Loba, ngarancabang</td></tr>
-  <tr><td>Palaku</td><td>Saeutik</td><td>Rupa-rupa</td><td>Réa</td></tr></tbody></table></div>
+  <tr><td>Palaku</td><td>Manusa biasa, saeutik</td><td>Bisa jin, sato nu bisa ngomong</td><td>Réa</td></tr>
+  <tr><td>Galur</td><td>Sajalur, hiji kajadian</td><td>Rupa-rupa</td><td>Pajurawet, kompléks</td></tr></tbody></table></div>
  ${h4('Kaasup ciri carpon, henteu?')}
- ${game('ci',[['Palakuna kaitung réa tur galurna ngarancabang',1],['Eusina kaharti ku akal (réalistis)',0],['Biasana nyaritakeun hiji kajadian utama',0],['Teu kanyahoan saha pangarangna',1],['Sok aya kajadian pamohalan, saperti sato bisa nyarita',1]],['Ciri carpon','Lain ciri carpon'])}`},
+ ${game('ci',[['Palaku caritana kaitung réa',1],['Sifat caritana naratif jeung fiktif',0],['Biasana nyaritakeun hiji kajadian',0],['Eusina kaharti ku akal atawa réalistis',0],['Galurna pajurawet tur kompléks',1]],['Ciri carpon','Lain ciri carpon'])}
+ ${tip('Soal Uji Kompeténsi: nu <b>henteu</b> kaasup ciri carpon téh “palaku caritana kaitung réa”.')}`},
 {t:'Struktur carpon',s:'Oriéntasi nepi ka koda',v:()=>`
  ${p('Struktur carpon téh kawas naék gunung: tegangna naék nepi ka puncak, tuluy turun deui. Pencét unggal titik.')}
  ${plotSvg()}
@@ -676,35 +693,64 @@ const C=[
   <tr><td>Résolusi</td><td>Isukna Pa Darma ménta dihampura, Ajat dibimbing.</td></tr>
   <tr><td>Koda</td><td>Ajat sadar yén kasalahan téh bahan diajar.</td></tr></tbody></table></div>
  ${tip('Urutanana: <b>oriéntasi → komplikasi → klimaks → résolusi → koda</b>. Résolusi = masalah réngsé; koda = piwejang di pungkasan. Ulah patukeur.')}`},
-{t:'Unsur intrinsik',s:'Téma, palaku, latar, amanat',v:()=>`
- ${p('Unsur intrinsik = unsur nu ngawangun carita <b>ti jero</b>. Pencét unggal kartu.')}
- ${rv('ui',[['Téma','Inti pikiran nu ngajiwaan sakabéh carita: kulawarga, sosial, atikan, cinta, budaya.'],['Palaku & watek','Palaku utama jeung pangrojong, katut sipatna.'],['Latar','Tempat, waktu, jeung suasana (pikasediheun, pikabungaheun, tegang).'],['Galur','Runtuyan kajadian: maju, mundur, mobok tengah.'],['Puseur sawangan','Posisi nu nyaritakeun: jalma kahiji (kuring) atawa katilu (manéhna/ngaran).'],['Amanat','Pesen moral nu hayang ditepikeun pangarang.']])}
+{t:'Unsur intrinsik & ékstrinsik',s:'Téma, palaku, latar, galur, amanat',v:()=>`
+ ${p('Unsur <b>intrinsik</b> = unsur nu ngawangun jengglengan carpon ti jero: <b>téma, tokoh jeung watekna, galur, latar, jeung amanat</b> (ditambah puseur sawangan). Pencét unggal kartu.')}
+ ${rv('ui',[['Téma','Hal atawa gagasan nu ditepikeun ku pangarang dina karyana: naon-naon nu ditepikeun ka nu maca.'],['Palaku & watek','Tokoh nu ngalalakon dina carita. Dina carpon mah umumna manusa biasa, watekna saperti sabar, barangasan, babarian, bageur, jujur, tukang linyok bohong.'],['Latar','Waktu jeung tempat lumangsungna kajadian. Tempat: kota, désa, sakola. Waktu: jam, tanggal, taun, beurang atawa peuting.'],['Galur','Plot atawa runtuyan kajadian: marélé (maju), mundur, jeung mobok tengah.'],['Puseur sawangan','Cara pangarang midangkeun tokoh, tindakan, latar, jeung peristiwa: jalma kahiji (kuring) atawa katilu (manéhna).'],['Amanat','Pesen pangarang ka nu maca: ajaran moral atawa étika hadé-goréng ngeunaan kalakuan, sikep, pikiran, ahlak, jeung tatakrama.']])}
+ ${h4('Unsur ékstrinsik')}
+ <div class="box"><p>Hal-hal <b>luareun carpon</b> nu masih aya patalina jeung ngawujudna carpon, upamana <b>saha nu ngarangna</b>, <b>saha nu macana</b>, jeung <b>di mana dimuatna</b> éta carpon.</p></div>
  ${h4('Tilu cara mikanyaho watek palaku')}
  <div class="flow"><div class="fn">Tina ucapan<small>naon nu diomongkeun</small></div><div class="fn">Tina paripolah<small>naon nu dilakukeun</small></div><div class="fn">Tina katerangan pangarang<small>dijelaskeun langsung</small></div></div>
  ${h4('Intrinsik atawa ékstrinsik?')}
- ${game('ie',[['Kasang tukang kahirupan pangarang',1],['Puseur sawangan',0],['Kaayaan sosial budaya basa carpon ditulis',1],['Latar suasana',0],['Ajén agama nu dianut ku pangarang',1]],['Intrinsik','Ékstrinsik'])}
- ${tip('<b>Téma</b> = dasar carita (umum). <b>Amanat</b> = pesen/piwejang (naon nu kudu dipigawé). <b>Rasa</b> lain unsur carpon.')}`},
+ ${game('ie',[['Saha nu ngarang carpon éta',1],['Puseur sawangan',0],['Di mana carpon éta dimuat',1],['Latar tempat jeung waktu',0],['Saha nu maca carpon éta',1]],['Intrinsik','Ékstrinsik'])}
+ ${tip('<b>Téma</b> = gagasan dasar. <b>Amanat</b> = pesen/piwejang. <b>Rasa</b> lain unsur carpon (soal Uji Kompeténsi).')}`},
 {t:'Galur & puseur sawangan',s:'Dua unsur nu sok tricky',v:()=>`
  ${h4('Galur')}
- <div class="seg" style="margin-bottom:12px"><button data-a="galur" data-v="maju" class="${S.sel.galur==='maju'?'on':''}">Maju</button><button data-a="galur" data-v="mundur" class="${S.sel.galur==='mundur'?'on':''}">Mundur</button><button data-a="galur" data-v="mobok" class="${S.sel.galur==='mobok'?'on':''}">Mobok tengah</button></div>
+ <div class="seg" style="margin-bottom:12px"><button data-a="galur" data-v="maju" class="${S.sel.galur==='maju'?'on':''}">Marélé (maju)</button><button data-a="galur" data-v="mundur" class="${S.sel.galur==='mundur'?'on':''}">Mundur</button><button data-a="galur" data-v="mobok" class="${S.sel.galur==='mobok'?'on':''}">Mobok tengah</button></div>
  <div id="galurv">${galurView()}</div>
- ${h4('Puseur sawangan')}
- <div class="seg" style="margin-bottom:12px"><button data-a="pus" data-v="kahiji" class="${S.sel.pus==='kahiji'?'on':''}">Jalma kahiji</button><button data-a="pus" data-v="katilu" class="${S.sel.pus==='katilu'?'on':''}">Jalma katilu</button></div>
+ <p class="hint" style="margin-top:6px">Catetan: buku paket nulis “mobok tengah (<i>flashback</i>)”. Lamun aya soal nu nyebut <i>flashback</i>, perhatikeun pilihan nu disadiakeun.</p>
+ ${h4('Puseur sawangan: 4 rupa')}
+ <div class="lb" style="grid-template-columns:repeat(2,minmax(0,1fr))">${PUS.map((x,i)=>`<button class="lbc ${i===S.sel.pus?'on':''}" data-a="pus" data-v="${i}"><div class="n" style="font-size:15px">${x[0]}</div><div class="s">${i<2?'Jalma kahiji':'Jalma katilu'}</div></button>`).join('')}</div>
  <div id="pusv">${pusView()}</div>
- ${tip('Carita galur maju bisa waé aya <b>sorot balik</b> sakeudeung (palaku ngingetan mangsa katukang). Éta can tangtu galur mundur. Tingali <b>sakabéh</b> runtuyan caritana.')}`},
+ ${tip('Ngabédakeun “manéhna” sarwanyaho jeung kawatesanan: lamun nu nyarita <b>apal kana pikiran/ingetan</b> palaku, éta <b>sarwanyaho</b>. Lamun ngan ngabéjakeun nu katingali, éta <b>kawatesanan</b>.')}`},
 {t:'Analisis cutatan',s:'Léngkah ngajawab soal',v:()=>`
  <div class="flow" style="margin-bottom:14px">${['Baca gemet','Téangan kecap konci (latar, kuring/manéhna)','Perhatikeun dialog & paripolah (watek)','Sindekkeun téma & amanat'].map((x,i)=>`<div class="fn">${i+1}. ${x}</div>${i<3?'<span class="ar">→</span>':''}`).join('')}</div>
  ${p('Pencét tombol warna pikeun nyirian kecap konci dina cutatan.')}
  <div class="chips" style="margin-bottom:10px">${[['lat','Latar'],['pus','Puseur sawangan'],['wat','Watek'],['sor','Sorot balik']].map(x=>`<button class="chip ${S.sel.hl.has(x[0])?'on':''}" data-a="hl" data-k="${x[0]}" style="min-height:40px">${x[1]}</button>`).join('')}</div>
  <div class="psg big ${[...S.sel.hl].map(k=>'s-'+k).join(' ')}" id="psg1">${P1H}</div>
  <div id="hld">${hlDetail()}</div>
- ${tip('Watek dicindekkeun tina <b>sakabéh</b> paripolah, lain tina hiji kecap. Ujang tungkul lain hartina isinan wungkul, sabab manéhna wani nawarkeun tanaga.')}`}
+ ${tip('Watek dicindekkeun tina <b>sakabéh</b> paripolah, lain tina hiji kecap. Ujang tungkul lain hartina isinan wungkul, sabab manéhna wani nawarkeun tanaga.')}`},
+{t:'Fikmin',s:'Fiksimini Basa Sunda',v:()=>`
+ <div class="box red" style="margin-bottom:14px"><h5>Fikmin (fiksimini)</h5><p>Karangan nu panjangna diwatesanan: <b>minimal 50 kecap, maksimal 150 kecap</b>, leuwih pondok batan carpon. Nu nulisna disebut <b>fikminer</b>. Kungsi aya istilah <i>carpon mini Sunda</i>, tapi teu lana.</p></div>
+ <div class="bars">${[['Fikmin','50–150 kecap',10],['Carpon','5.000–7.000 karakter (4–7 kaca A4)',45],['Novél','panjang, pajurawet',100]].map(r=>`<div class="br"><div class="t"><span>${r[0]}</span><span>${r[1]}</span></div><div class="tr"><i style="width:${r[2]}%;background:${r[0]==='Fikmin'?'var(--red)':'var(--rln)'}"></i></div></div>`).join('')}</div>
+ ${h4('Lahir di fésbuk')}
+ <div class="tl">${[['16 Sép 2011','Grup FBS diadegkeun'],['Kuncén','Godi Suwarna'],['Kutilan','Kuliah Tilu Menitan'],['2016','Serat Sapamidangan']].map((e,i)=>`<button class="tl-n ${i===(S.sel.fb||0)?'on':''}" data-a="fb" data-i="${i}"><span class="tl-d">${e[0]}</span><span class="tl-dot"></span><span class="tl-t">${e[1]}</span></button>`).join('')}</div>
+ <div class="detail">${['Grup Fésbuk <b>“Fiksimini Basa Sunda” (FBS)</b> dijieun tanggal <b>16 Séptémber 2011</b>, dirintis ku <b>Naséarudin Aéhar</b> (wartawan jeung sastrawan Sunda). Anggotana rébuan; disebut <b>lapak fikmin</b> atawa lapak FBS.','Sastrawan Sunda nu jadi <b>kuncén</b> FBS nyaéta <b>Godi Suwarna</b>. Anjeunna remen ngoméntaran jeung ngaguar pangalaman ngarang.','Dina lapak FBS aya rubrik <b>“Kutilan” (Kuliah Tilu Menitan)</b>: pedaran/koméntar Godi Suwarna kana fikmin nu diposting.','Antologi babarengan <b>Serat Sapamidangan: Antologi Fiksimini Basa Sunda</b> (Disparbud Jabar, 2016): <b>100 fikmin karya 100 pangarang</b>.'][S.sel.fb||0]}</div>
+ ${h4('Antologi fikmin karya mandiri')}
+ <div class="scroll"><table class="tb"><thead><tr><th>Judul</th><th>Pangarang</th></tr></thead><tbody>${[['Lalakon Awon (2001)','Godi Suwarna'],['Noél Bulan ku Asiwung (2012), Kalakay (2013)','Déni Riaddy'],['Dayeuh Kasareupnakeun (2015)','Nazarudin Azhar'],['Hompimpah (2016)','Hadi AKS']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</tbody></table></div>
+ ${h4('Opat diménsi fikmin nu alus')}
+ ${rv('fd',[['1. Basa','Fikminer kudu parigel milih kekecapan jeung nulad éjahan baku.'],['2. Jejer/téma','Téma nu nyengceling, can ditulis ku fikminer séjén.'],['3. Tokoh','Najan pondok, tokohna kudu mibanda karakter nu kuat.'],['4. Alur','Tetep kudu ngaleunjeur, teu meunang ngacapruk; karasa aya wirahma carita.']])}
+ ${tip('Fikmin jeung carpon <b>sarua</b> kudu boga jejer, tokoh, alur, latar, jeung amanat. Bédana: fikmin leuwih pondok, <b>éndingna kudu keuna</b> jeung ngasongkeun daya tafsir ka nu maca.')}`},
+{t:'Kalimah aktif & pasif',s:'N- vs di-',v:()=>`
+ <div class="g2"><div class="box"><h5>Kalimah aktif</h5><p>Jejer = <b>palaku</b>. Caritaan maké rarangkén <b>N-</b> (maca, meuli, nulis) atawa <b>N—keun</b> (nyakolakeun).</p></div><div class="box red"><h5>Kalimah pasif</h5><p>Jejer = <b>pangrandap</b> (nu dikenaan pagawéan). Caritaan maké <b>di-</b> atawa <b>di—keun</b> (dipacok, dibéré, dipangmeulikeun). Rarangkén <b>ka-</b> ogé bisa pasif (katarajang, kadupak).</p></div></div>
+ ${h4('Robah aktif jadi pasif')}
+ <div class="ap">${S.sel.aps?`<span class="apc u">Abdi<small>J · pangrandap</small></span><span class="apc c">bet disakolakeun<small>C · pasif</small></span><span class="apc j">ku ema.<small>U · palaku</small></span>`:`<span class="apc j">Ema<small>J · palaku</small></span><span class="apc c">bet nyakolakeun<small>C · aktif</small></span><span class="apc u">abdi.<small>U · pangrandap</small></span>`}</div>
+ <div style="margin:10px 0"><button class="btn primary" data-a="aps">${S.sel.aps?'Balikkeun jadi aktif':'Robah jadi pasif'}</button></div>
+ ${p('(1) Jejer aktif robah jadi udagan pasif; (2) udagan aktif robah jadi jejer pasif; (3) rarangkén N-/N—keun robah jadi di-/di—keun.')}
+ ${h4('Tangtukeun: aktif atawa pasif?')}
+ ${game('ap',AP,['Aktif','Pasif'])}
+ ${tip('Jebakan: “Manéhna <b>diajar</b> ngawih” <b>lain</b> pasif, sabab “diajar” lain pagawéan nu dikenakeun ku batur. Kalimah aktif nu pagawéanana teu butuh udagan (contona <b>dagang</b>, <b>sasapu</b>) teu bisa dirobah jadi pasif.')}`},
+{t:'Ngarang carpon',s:'Pituduh nulis',v:()=>`
+ ${p('Saméméh ngarang carpon, perhatikeun pituduh ieu:')}
+ <div class="g2">${[['a. Basana','Ditulis maké basa Sunda nu bener tur merenah, komunikatif, babari kaharti ku nu maca.'],['b. Témana','Kudu aktual, nyaritakeun hal-hal nu keur meujeuhna ramé dicaritakeun.'],['c. Alurna','Ngaleunjeur atawa ngaruntuy, henteu ka ditu ka dieu. Logika jeung hayalan kudu imbang.'],['d. Latar & tokoh','Kudu puguh latar kajadian jeung saha tokohna, sing kaciri watek atawa karakterna.']].map(x=>`<div class="box"><h5>${x[0]}</h5><p>${x[1]}</p></div>`).join('')}</div>
+ ${h4('Pariksa carpon anjeun')}
+ <div class="ck">${['Basana bener, merenah, babari kaharti','Témana aktual','Alurna ngaleunjeur, logika jeung hayalan imbang','Latar jeung tokohna puguh, wateknana kaciri','Aya amanat keur nu maca'].map((x,i)=>`<button class="${S.ck&&S.ck.has(i)?'on':''}" data-a="ckc" data-i="${i}"><span class="bx">${S.ck&&S.ck.has(i)?'✓':''}</span>${x}</button>`).join('')}</div>
+ ${tip('Ngarang mah ulah waka mikiran karya nu linuhung. Baca heula karya batur, tuluy kedalkeun uneg-uneg ku cara sorangan.')}`}
 ];
 function plotSvg(){const pts=[[50,160],[165,108],[270,44],[385,112],[480,156]];const W=530,H=210;const d='M'+pts.map(q=>q.join(',')).join(' L');
  return `<svg class="pyr" viewBox="0 0 ${W} ${H}" role="img" aria-label="Struktur carpon" style="max-width:560px"><path d="${d}" style="fill:none;stroke:var(--rln);stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/>${pts.map((q,i)=>{const on=i===S.sel.plot;return `<g data-a="plot" data-i="${i}" role="button" tabindex="0" aria-label="${PLOT[i][0]}"><circle cx="${q[0]}" cy="${q[1]}" r="${on?18:14}" style="fill:${on?'var(--red)':'var(--sf)'};stroke:var(--red);stroke-width:3"/><text x="${q[0]}" y="${q[1]+(i===2?-24:34)}" text-anchor="middle" font-size="19" style="fill:var(--ink)">${PLOT[i][0]}</text></g>`}).join('')}</svg>`}
 function plotDetail(){const x=PLOT[S.sel.plot];return `<div class="detail"><b>${x[0]}</b> · bagian ${x[1].toLowerCase()}<br>${x[2]}</div>`}
 function galurView(){const g=GALUR[S.sel.galur];return `<div class="flow">${g.slice(0,3).map((x,i)=>`<div class="fn" style="${x[0]==='A'?'':'opacity:.95'}">${i+1}. Kajadian ${x[0]}<small>${x[1]}</small></div>${i<2?'<span class="ar">→</span>':''}`).join('')}</div><div class="detail">${g[3]}</div>`}
-function pusView(){return S.sel.pus==='kahiji'?`<div class="box"><p>“<b>Kuring</b> ngusapan poto heubeul nu geus semu konéng. Harita <b>kuring</b> kelas opat SD…”</p></div><div class="detail">Ngagunakeun kecap <b>kuring / sim kuring</b>. Bisa jadi palaku utama (nyaritakeun dirina sorangan) atawa ngan panyaksi (nyaritakeun batur).</div>`:`<div class="box"><p>“<b>Ujang</b> geus nangtung hareupeun warung. ‘Ceu, bilih aya padamelan,’ <b>cenah</b>. <b>Manéhna</b> imut…”</p></div><div class="detail">Ngagunakeun <b>ngaran palaku</b> atawa kecap <b>manéhna</b>. Nu nyarita aya di luar carita.</div>`}
+function pusView(){const x=PUS[S.sel.pus]||PUS[0];return `<div class="box" style="margin-top:10px"><p>${x[1]}</p></div><div class="detail">${x[2]}</div>`}
 const HLD={lat:'<b>Latar:</b> waktu isuk-isuk kénéh, tempat hareupeun warung Ceu Iah, suasana haru.',pus:'<b>Puseur sawangan:</b> jalma katilu. Taya kecap kuring; palaku disebut ku ngaranna jeung kecap “cenah”, “témbalna”.',wat:'<b>Watek Ujang:</b> daék usaha jeung digawé, teu hayang ngan saukur dibéré.',sor:'<b>Sorot balik:</b> ngajelaskeun naha Ceu Iah daék méré pagawéan, sabab kungsi ngalaman kasusah nu sarua. Galur sakabéhna tetep maju.'};
 function hlDetail(){const k=[...S.sel.hl];return k.length?`<div class="detail">${k.map(x=>HLD[x]).join('<br>')}</div>`:''}
 
@@ -781,7 +827,7 @@ function tokohCard(){const t=TOKOH[S.sel.tokoh];const ini=t.n.replace(/\./g,'').
 function levDetail(){const l=LEV[S.sel.lev];return `<div class="detail"><b>${l[0]} → ${l[2]}</b><br>${l[3]}<br><span style="display:block;margin-top:6px">${l[4]}</span></div>`}
 
 const CH={carpon:{t:'Carpon',steps:C,next:'biografi',nt:'Lajeng ka Biografi →'},biografi:{t:'Biografi',steps:B,next:'basa',nt:'Lajeng ka Tokoh & Basa →'},basa:{t:'Tokoh & Basa',steps:T,next:'latihan',nt:'Mimitian latihan →'}};
-const ANS={ci:[1,0,0,1,1],ie:[1,0,1,0,1],eu:[0,0,1,0,1],wd:[0,1,2],sd:[0,0,1,1,0],an:[1,2,0],ft:FT.map(x=>x[1]),ck:COCOG.map(c=>TOKOH.findIndex(t=>t.id===c[1])),lr:LARAP_ANS};
+const ANS={ap:AP.map(x=>x[1]),ci:[1,0,0,0,1],ie:[1,0,1,0,1],eu:[0,0,1,0,1],wd:[0,1,2],sd:[0,0,1,1,0],an:[1,2,0],ft:FT.map(x=>x[1]),ck:COCOG.map(c=>TOKOH.findIndex(t=>t.id===c[1])),lr:LARAP_ANS};
 
 /* ===== tutor ===== */
 function shell(b){return `<div class="tutor card"><aside class="t-side"><div class="ts-h">Runtuyan bahan</div><div class="steps" id="nav-${b}"></div></aside><div class="t-main"><div class="tm-top"><div><div class="tm-k" id="k-${b}"></div><h2 class="tm-title" id="ti-${b}"></h2></div><span class="badge" id="c-${b}"></span></div><div class="tm-prog"><i id="pr-${b}"></i></div><div class="tm-body" id="bd-${b}"></div><div class="tm-foot"><button class="btn" data-a="prev" data-b="${b}" id="pv-${b}">← Saméméhna</button><span class="count" id="ct-${b}"></span><button class="btn primary" data-a="next" data-b="${b}" id="nx-${b}">Lajeng →</button></div></div></div>`}
@@ -798,23 +844,28 @@ function goStep(b,i,scroll){const L=CH[b].steps;i=Math.max(0,Math.min(L.length-1
 
 /* ===== soal ===== */
 const Q=[
-['Ingetan','Carpon dina sastra Sunda mimiti mekar dina majalah … sarta buku kumpulan carpon munggaranana nyaéta ….',['Sipatahoenan (1929) – Dogdog Pangréwong','Parahiangan (1929) – Dogdog Pangréwong','Parahiangan (1930) – Baruang ka nu Ngarora','Manglé (1929) – Carita Biasa','Volksalmanak (1930) – Dogdog Pangréwong'],1,'Carpon Sunda mimiti mekar dina majalah Parahiangan (1929). Buku kumpulan carpon munggaran: Dogdog Pangréwong karya G.S. (1930). Baruang ka nu Ngarora mah novél.',['carpon',0]],
+['Ingetan','Carpon dina sastra Sunda mimiti sumebar dina majalah … sarta buku kumpulan carpon munggaranana nyaéta ….',['Sipatahoenan – Dogdog Pangréwong karya G.S.','Parahiangan – Dogdog Pangréwong karya G.S.','Parahiangan – Baruang ka nu Ngarora karya D.K. Ardiwinata','Manglé – Carita Biasa karya R.A.F.','Parahiangan – Carita Biasa karya R.A.F.'],1,'Carpon Sunda mimiti sumebar dina majalah Parahiangan. Buku kumpulan carpon munggaran: Dogdog Pangréwong karya G.S. (1930). Baruang ka nu Ngarora mah novél; Carita Biasa lain nu munggaran.',['carpon',0]],
 ['Jebakan','Pernyataan nu bener ngeunaan bédana carpon jeung dongéng nyaéta ….',['Carpon jeung dongéng sarua-sarua anonim sabab sumebar ti hiji jalma ka jalma séjén','Dongéng mah réalistis, ari carpon mah sok aya unsur pamohalan','Carpon jelas pangarangna jeung eusina kaharti ku akal, ari dongéng mah anonim tur mindeng aya pamohalan','Carpon ditepikeun sacara lisan, ari dongéng mah sok ditulis dina majalah','Duanana kaasup karya sastra wangun ugeran nu kaiket ku guru wilangan'],2,'Carpon: aya pangarangna, réalistis. Dongéng: anonim, sok aya pamohalan. Duanana lancaran, lain ugeran.',['carpon',1]],
 ['Ingetan','Ieu di handap anu HENTEU kaasup ciri carpon, nyaéta ….',['réngsé dibaca dina sakali diuk','museur kana hiji kajadian utama','palakuna saeutik jeung latarna kawatesanan','konflikna loba tur galurna ngarancabang ka sababaraha jalur','kajadianana mindeng kapanggih dina kahirupan sapopoé'],3,'Konflik loba jeung galur ngarancabang téh ciri novél. Carpon mah museur kana hiji kajadian utama.',['carpon',1]],
 ['Jebakan','Ieu di handap anu HENTEU kaasup unsur intrinsik carpon, nyaéta ….',['kasang tukang kahirupan pangarang','puseur sawangan','galur','amanat','latar suasana'],0,'Kasang tukang pangarang téh unsur ékstrinsik (ti luar carita). Latar suasana, galur, puseur sawangan, amanat mah intrinsik.',['carpon',3]],
 ['Ingetan','Bagian carpon nu ngawanohkeun palaku, latar tempat, latar waktu, jeung kaayaan awal saméméh muncul masalah disebut ….',['komplikasi','klimaks','koda','résolusi','oriéntasi'],4,'Oriéntasi = bubuka: ngawanohkeun palaku jeung latar saméméh aya masalah.',['carpon',2]],
 ['Analisis','Runtuyan struktur carpon nu bener nyaéta ….',['oriéntasi – klimaks – komplikasi – résolusi – koda','oriéntasi – komplikasi – résolusi – klimaks – koda','oriéntasi – komplikasi – klimaks – résolusi – koda','komplikasi – oriéntasi – klimaks – koda – résolusi','oriéntasi – résolusi – komplikasi – klimaks – koda'],2,'Masalah muncul (komplikasi) heula, nepi ka puncak (klimaks), kakara réngsé (résolusi) jeung dipungkas ku koda.',['carpon',2]],
-['Analisis',psg(P1,'Baca cutatan carpon ieu')+'Puseur sawangan dina cutatan di luhur nyaéta ….',['jalma kahiji, pangarang jadi palaku utama','jalma kahiji, pangarang ngan jadi panyaksi','campuran jalma kahiji jeung jalma katilu','jalma katilu, nu nyarita aya di luar carita','jalma kadua, pangarang nyarita langsung ka nu maca'],3,'Taya kecap kuring. Palaku disebut ku ngaranna (Ujang, Ceu Iah) jeung kecap “cenah”, “témbalna”. Kecap “abdi” aya dina dialog Ujang, lain nu nyaritakeun.',['carpon',5]],
+['Jebakan',psg(P1,'Baca cutatan carpon ieu')+'Puseur sawangan dina cutatan di luhur nyaéta ….',['jalma kahiji, “kuring” jadi tokoh utama','jalma kahiji, “kuring” jadi tokoh tambahan','jalma katilu kawatesanan, nu nyarita ngan saukur panitén','jalma katilu sarwanyaho, nu nyarita apal kana pikiran jeung parasaan palaku','jalma kadua, pangarang nyarita langsung ka nu maca'],3,'Taya kecap kuring dina narasi (kecap “abdi” ngan aya dina dialog Ujang), jadi jalma katilu. Nu nyarita apal kana ingetan Ceu Iah (“Inget kana dirina baheula…”), hartina sarwanyaho, lain kawatesanan.',['carpon',4]],
 ['Analisis',psg(P1,'Baca cutatan carpon ieu')+'Watek Ujang nu paling luyu jeung eusi cutatan nyaéta ….',['isinan, sabab ngomongna bari tungkul','babarian, gampang ceurik','sok ngandelkeun pitulung batur','hayang dipikawelas ku batur','daék usaha, teu hayang ngan saukur dibéré'],4,'Ujang nawarkeun tanaga (“abdi daék ngabantu”) jeung gancang digawé. Tungkul jeung cimataan teu cukup pikeun nyindekkeun isinan atawa babarian.',['carpon',5]],
 ['Analisis',psg(P1,'Baca cutatan carpon ieu')+'Kalimah “Inget kana dirina baheula, basa kapaksa eureun sakola lantaran indungna gering” dina cutatan di luhur fungsina pikeun ….',['nuduhkeun yén galur carpon sagemblengna galur mundur','ngajelaskeun alesan Ceu Iah daék méré pagawéan ka Ujang','ngawanohkeun palaku utama carita','nuduhkeun puncak konflik dina carita','nétélakeun latar waktu kajadian'],1,'Éta sorot balik sakeudeung nu ngajelaskeun simpati Ceu Iah. Galur sakabéhna tetep maju.',['carpon',5]],
 ['Analisis',psg(P1,'Baca cutatan carpon ieu')+'Amanat nu bisa dicindekkeun tina cutatan di luhur nyaéta ….',['urang kudu bisa ngarasakeun kasusah batur sarta daék silih tulungan','budak leutik ulah digawé di warung','kudu jajan saperluna sangkan duitna aya sésa','sakola teu penting lamun kaayaan keur susah','kudu ceurik sangkan dipikawelas ku batur'],0,'Ceu Iah ngarasakeun kasusah Ujang sabab kungsi ngalaman sorangan, tuluy nulungan. Ujang ogé usaha, teu ngan ménta.',['carpon',3]],
-['Analisis',psg(P2,'Baca cutatan carpon ieu')+'Galur cutatan di luhur nyaéta ….',['galur maju, sabab dimimitian ku kajadian ayeuna','galur mundur, sabab nyaritakeun deui kajadian mangsa ka tukang','galur mobok tengah, sabab dimimitian ku puncak konflik','galur maju, sabab kajadianana runtut ti budak nepi ka kolot','teu boga galur sabab ngan ngagambarkeun poto'],1,'Dimimitian ku kaayaan ayeuna (ngusapan poto), tuluy mundur ka mangsa kuring kelas opat SD: galur mundur (flashback).',['carpon',4]],
+['Analisis',psg(P2,'Baca cutatan carpon ieu')+'Galur cutatan di luhur nyaéta ….',['galur maju, sabab dimimitian ku kajadian ayeuna','galur mundur, sabab nyaritakeun deui kajadian mangsa ka tukang','galur mobok tengah, sabab dimimitian ku puncak konflik','galur maju, sabab kajadianana runtut ti budak nepi ka kolot','teu boga galur sabab ngan ngagambarkeun poto'],1,'Dimimitian ku kaayaan ayeuna (ngusapan poto), tuluy mundur ka mangsa kuring kelas opat SD: galur mundur.',['carpon',4]],
 ['Analisis',psg(P2,'Baca cutatan carpon ieu')+'Puseur sawangan jeung latar suasana cutatan di luhur nyaéta ….',['jalma katilu – pikabungaheun','jalma kahiji panyaksi – tegang','jalma kahiji palaku utama – pikabungaheun','jalma kahiji palaku utama – pikasediheun (sono)','jalma katilu – pikasediheun'],3,'“Kuring” nyaritakeun pangalamanana sorangan (palaku utama). Suasana sedih jeung sono sabab Bapa geus euweuh, sanajan nu diinget téh kajadian nu ngabungahkeun.',['carpon',4]],
 ['Analisis',psg(P2,'Baca cutatan carpon ieu')+'Kalimah “Ayeuna sapédah éta geus euweuh, kitu deui Bapa” nuduhkeun yén ….',['Bapa ngajual sapédahna','kuring leungiteun sapédah','Bapa indit ngumbara ka kota','poto éta geus leungit','Bapa geus tilar dunya'],4,'Sorana ngan “kadéngé dina ingetan”, hartina Bapa geus pupus. Ieu harti nu teu ditulis langsung (implisit).',['carpon',5]],
 ['Analisis',psg(P3,'Baca cutatan carpon ieu')+'Watek Pa Darma dina cutatan di luhur nyaéta ….',['gampang ambek, tapi daék ngaku salah','sabar tur soméah ka bawahan','barangasan tur teu daék éléh','teu paduli ka batur','sombong ka bawahanana'],0,'Pa Darma ngagebrag méja (gampang ambek), tapi isukna ménta dihampura (daék ngaku salah). Pilihan “teu daék éléh” bertentangan jeung kalakuanana isukna.',['carpon',3]],
 ['Jebakan',psg(P3,'Baca cutatan carpon ieu')+'Bagian “Jat, hampura Bapa kamari. Bapa keur capé, loba pikiran” kaasup kana struktur ….',['oriéntasi','komplikasi','klimaks','résolusi','koda'],3,'Masalahna mimiti réngsé, aya jalan kaluar: résolusi. Koda mah piwejang di pungkasan carita, lain réngsé konflik.',['carpon',2]],
-['Ingetan','Carpon nu ngagunakeun puseur sawangan jalma kahiji bisa dicirian ku ayana ….',['ngaran palaku jeung kecap manéhna','kecap urang jeung aranjeun','kecap kuring atawa sim kuring dina narasi','loba paguneman antarpalaku','katerangan tempat nu jéntré'],2,'Jalma kahiji: “kuring/sim kuring” dina narasi. Paguneman mah aya dina sagala rupa puseur sawangan.',['carpon',4]],
+['Ingetan','Carpon nu ngagunakeun puseur sawangan jalma kahiji bisa dicirian ku ayana ….',['ngaran palaku jeung kecap manéhna','kecap urang jeung aranjeun','kecap kuring atawa sim kuring dina narasi','loba paguneman antarpalaku','katerangan tempat nu jéntré'],2,'Jalma kahiji: “kuring” dina narasi, boh salaku tokoh utama boh tokoh tambahan. Jalma katilu maké “manéhna” atawa ngaran jalma. Paguneman mah aya dina sagala rupa puseur sawangan.',['carpon',4]],
 ['Jebakan','Carpon dimimitian ku kajadian Asép keur dikepung warga di pasar. Satuluyna dicaritakeun naha Asép bisa dituduh maling, tuluy dipungkas ku kabuktian yén Asép teu salah. Galur carpon éta nyaéta ….',['galur mobok tengah','galur maju','galur mundur','galur ngarancabang','galur sorot hareup'],0,'Carita dimimitian ti tengah konflik (dikepung), tuluy asal-usulna, terus réngsé: mobok tengah.',['carpon',4]],
+['Ingetan','Pernyataan nu bener ngeunaan fikmin (fiksimini) basa Sunda nyaéta ….',['panjangna diwatesanan, minimal 50 kecap jeung maksimal 150 kecap','panjangna 5.000–7.000 karakter atawa 4–7 kaca A4','teu kudu boga tokoh, alur, jeung latar sabab pondok pisan','mimiti sumebar dina majalah Parahiangan','pangarangna disebut carponer'],0,'Fikmin 50–150 kecap, pangarangna disebut fikminer. Ukuran 5.000–7.000 karakter mah carpon. Fikmin tetep kudu boga jejer, tokoh, alur, latar, jeung amanat.',['carpon',6]],
+['Ingetan','Grup Fésbuk “Fiksimini Basa Sunda” dijieun 16 Séptémber 2011 dirintis ku …, sedengkeun sastrawan nu jadi kuncénna sarta ngasuh rubrik “Kutilan” nyaéta ….',['Godi Suwarna – Naséarudin Aéhar','Naséarudin Aéhar – Godi Suwarna','Hadi AKS – Godi Suwarna','Déni Riaddy – Hadi AKS','Ajip Rosidi – Naséarudin Aéhar'],1,'Perintis FBS: Naséarudin Aéhar (wartawan jeung sastrawan Sunda). Kuncénna: Godi Suwarna, nu ngasuh rubrik Kutilan (Kuliah Tilu Menitan). Ulah patukeur.',['carpon',6]],
+['Jebakan','Ieu di handap anu HENTEU kaasup kalimah pasif, nyaéta ….',['Adang katarajang kasakit panas.','Mang Kurdi kadupak béca.','Manéhna diajar ngawih di sanggar.','Manuk diparaban ku kuring.','Barudak dibawa piknik ku guruna.'],2,'“Diajar” lain pagawéan nu dikenakeun ku batur, jadi kalimahna lain pasif. Rarangkén ka- (katarajang, kadupak) ogé nuduhkeun pasif.',['carpon',7]],
+['Analisis','Ieu di handap kalimah aktif anu HENTEU bisa dirobah jadi kalimah pasif, nyaéta ….',['Mamah keur ngamandian Dédé.','Kuring mangmeulikeun buku keur Adé.','Dadang ngakutan sayuran ti kebon.','Mang Mahdi dagang sayur di pasar.','Aki nuju ngala lauk di balong.'],3,'Ngamandian → dimandian, mangmeulikeun → dipangmeulikeun, ngakutan → diakutan, ngala → dialaan. “Dagang” teu bisa dirobah jadi di- sabab sayurna lain nu dikenaan pagawéan “dagang”.',['carpon',7]],
+['Analisis','Kalimah pasif tina “Néng Rika maca buku di perpustakaan” nyaéta ….',['Néng Rika dibacakeun buku di perpustakaan.','Di perpustakaan Néng Rika maca buku.','Buku téh maca Néng Rika di perpustakaan.','Néng Rika kabaca buku di perpustakaan.','Buku dibaca ku Néng Rika di perpustakaan.'],4,'Udagan (buku) jadi jejer, maca → dibaca, jejer (Néng Rika) jadi palaku ku Néng Rika. Pilihan B ngan ngarobah runtuyan, tetep aktif.',['carpon',7]],
 ['Ingetan','Kecap biografi asalna tina basa Yunani, nyaéta bios jeung graphein, nu hartina ….',['buku jeung tulisan','jalma jeung carita','kahirupan jeung élmu','hirup jeung tulisan','riwayat jeung gambar'],3,'Bios = hirup, graphein = tulisan. Biografi = tulisan ngeunaan hirup hiji jalma.',['biografi',0]],
 ['Jebakan','Bédana biografi jeung otobiografi nu paling tepat nyaéta ….',['biografi ngan pikeun tokoh nu geus pupus, otobiografi pikeun nu masih hirup','otobiografi mah ngan medar préstasi tokoh','biografi ngagunakeun puseur sawangan jalma kahiji','otobiografi teu kaasup karya nonfiksi','biografi ditulis ku jalma séjén, ari otobiografi ditulis ku tokohna sorangan'],4,'Nu ngabédakeun: saha nu nulis. Biografi bisa ditulis basa tokohna masih hirup; otobiografi tetep nonfiksi.',['biografi',1]],
 ['Analisis',psg('Kuring lahir di hiji lembur leutik di Ciamis. Waktu kelas tilu SD, kuring kapaksa ngabantu Ema dagang kuéh unggal isuk saméméh indit sakola. Kiwari kuring geus dua puluh taun jadi guru di lembur sorangan.','Baca cutatan ieu')+'Ciri nu nuduhkeun yén cutatan di luhur téh otobiografi, lain biografi, nyaéta ….',['aya ngaran tempat lahir tokoh','aya katerangan waktu kajadian','tokoh nu dicaritakeun nyebut dirina “kuring”','kajadianana dicaritakeun sacara kronologis','aya kasusah nu disanghareupan tokoh'],2,'Ngaran tempat, waktu, kronologis, jeung kasusah aya dina biografi ogé. Nu has otobiografi: tokohna nyaritakeun dirina sorangan (kuring).',['biografi',1]],
@@ -846,7 +897,7 @@ const Q=[
 ];
 const L5='ABCDE';
 function qList(){return Q.map((q,i)=>i).filter(i=>S.qf==='all'?true:S.qf==='no'?(S.ans[i]!==undefined&&S.ans[i]!==Q[i][3]):Q[i][5][0]===S.qf)}
-function stats(){let ok=0,no=0;for(const k in S.ans){if(!Q[k])continue;(S.ans[k]===Q[k][3])?ok++:no++}return{ok,no,bl:45-ok-no}}
+function stats(){let ok=0,no=0;for(const k in S.ans){if(!Q[k])continue;(S.ans[k]===Q[k][3])?ok++:no++}return{ok,no,bl:50-ok-no}}
 function renderQuiz(anim){const list=qList(),m=$('#qMain');
  if(!list.length){m.innerHTML=`<div class="card empty">${S.qf==='no'?'Can aya jawaban nu salah. Mantap, atawa can dimimitian.':'Teu aya soal.'}</div>`;renderGrid();return}
  if(!list.includes(S.qi))S.qi=list[0];
@@ -859,15 +910,15 @@ function renderQuiz(anim){const list=qList(),m=$('#qMain');
   ${done?`<div class="why ${a===q[3]?'ok':'no'}"><h5>${a===q[3]?'Bener!':'Can pas, jawabanana '+L5[q[3]]}</h5><p>${q[4]}</p><a href="#${lk[0]}" data-a="learn" data-b="${lk[0]}" data-i="${lk[1]}">Diajar deui: ${CH[lk[0]].steps[lk[1]].t} →</a></div>`:''}
   <div class="qfoot"><button class="btn" data-a="qprev" ${pos===0?'disabled':''}>← Saméméhna</button><button class="btn primary" data-a="qnext">${pos===list.length-1?'Tingali hasil':'Satuluyna →'}</button></div></div>`;renderGrid()}
 function renderGrid(){const st=stats();$('#sc').textContent=st.ok;$('#nOk').textContent=st.ok;$('#nNo').textContent=st.no;$('#nBl').textContent=st.bl;
- $('#sbOk').style.width=st.ok/45*100+'%';$('#sbNo').style.width=st.no/45*100+'%';
+ $('#sbOk').style.width=st.ok/50*100+'%';$('#sbNo').style.width=st.no/50*100+'%';
  $('#grid').innerHTML=qList().map(i=>{const a=S.ans[i];return `<button class="${a===undefined?'':a===Q[i][3]?'ok':'no'} ${i===S.qi?'cur':''}" data-a="qgo" data-i="${i}" aria-label="Soal ${i+1}">${i+1}</button>`}).join('');
  $$('#qFilter button').forEach(b=>b.classList.toggle('on',b.dataset.f===S.qf));renderHome()}
 
 /* ===== beranda ===== */
 const HAF=[['1929','Carpon mekar di majalah Parahiangan'],['1930','Dogdog Pangréwong (G.S.)'],['1914','Baruang ka nu Ngarora'],['1989','Hadiah Sastra Rancagé'],['Bios + graphein','hirup + tulisan'],['O – K – K – R – K','Oriéntasi, komplikasi, klimaks, résolusi, koda'],['O – KP – R','Struktur biografi'],['Kuring / manéhna','Puseur sawangan kahiji / katilu'],['Dahar → neda → tuang','Loma → sorangan → batur'],['Balik → wangsul → mulih','Loma → sorangan → batur'],['Imah → rorompok → bumi','Loma → sorangan → batur'],['Indit → mios → angkat','Loma → sorangan → batur']];
 function renderHome(){const n=k=>[...S.done].filter(x=>x.startsWith(k+':')).length;const dc=n('carpon'),db=n('biografi'),dt=n('basa'),st=stats(),tot=dc+db+dt;
- $('#heroDone').textContent=tot;$('#kpiPct').textContent=Math.round(tot/16*100)+'%';
- $('#pb-carpon').style.width=dc/6*100+'%';$('#pb-biografi').style.width=db/5*100+'%';$('#pb-basa').style.width=dt/5*100+'%';$('#pb-latihan').style.width=(st.ok+st.no)/45*100+'%';
+ $('#heroDone').textContent=tot;$('#kpiPct').textContent=Math.round(tot/19*100)+'%';
+ $('#pb-carpon').style.width=dc/9*100+'%';$('#pb-biografi').style.width=db/5*100+'%';$('#pb-basa').style.width=dt/5*100+'%';$('#pb-latihan').style.width=(st.ok+st.no)/50*100+'%';
  $('#heroScore').textContent=st.ok+st.no?Math.round(st.ok/(st.ok+st.no)*100)+'%':'–';$('#heroScoreS').textContent=st.ok+st.no?`${st.ok} bener tina ${st.ok+st.no}`:'can dimimitian'}
 function initHome(){$('#miniSila').innerHTML=PLOT.map(x=>`<i>${x[0]}</i>`).join('');
  setTimeout(()=>$$('#miniSila i').forEach((el,i)=>setTimeout(()=>el.style.width=[55,72,100,72,55][i]+'%',i*120)),1500);
@@ -913,7 +964,10 @@ const A={
  tl0:e=>{S.sel.tl0=+e.dataset.i;rerender();SFX.pop()},
  plot:e=>{S.sel.plot=+e.dataset.i;rerender();SFX.pop()},
  galur:e=>{S.sel.galur=e.dataset.v;$$('[data-a=galur]').forEach(b=>b.classList.toggle('on',b===e));$('#galurv').innerHTML=galurView();SFX.click()},
- pus:e=>{S.sel.pus=e.dataset.v;$$('[data-a=pus]').forEach(b=>b.classList.toggle('on',b===e));$('#pusv').innerHTML=pusView();SFX.click()},
+ pus:e=>{S.sel.pus=+e.dataset.v;rerender();SFX.click()},
+ fb:e=>{S.sel.fb=+e.dataset.i;rerender();SFX.pop()},
+ aps:()=>{S.sel.aps=!S.sel.aps;rerender();SFX.step()},
+ ckc:e=>{const i=+e.dataset.i;S.ck.has(i)?S.ck.delete(i):S.ck.add(i);rerender();SFX.click()},
  hl:e=>{const k=e.dataset.k;S.sel.hl.has(k)?S.sel.hl.delete(k):S.sel.hl.add(k);rerender();SFX.pop()},
  wanda:e=>{S.sel.wanda=+e.dataset.i;rerender();SFX.pop()},
  str:()=>{S.sel.str=!S.sel.str;rerender();SFX.pop()},
